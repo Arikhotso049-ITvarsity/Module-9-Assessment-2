@@ -1,0 +1,331 @@
+
+/* =====================================
+   FOODIEFANATIX - PREMIUM FOOD BLOG
+   ===================================== */
+
+:root {
+    --dark: #171411;
+    --dark-soft: #29211c;
+    --gold: #d5a34a;
+    --cream: #f7f1e8;
+    --white: #ffffff;
+    --muted: #aaa19a;
+    --accent: #a64b32;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: rgba(23, 20, 17, 0.95);
+    backdrop-filter: blur(15px);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(213,163,74,0.2);
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--white) !important;
+    letter-spacing: -1px;
+}
+
+.navbar-brand span {
+    color: var(--gold);
+}
+
+.nav-link {
+    color: #eee !important;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-left: 22px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--gold) !important;
+}
+
+/* HERO BACKGROUND */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 100px 10%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(15, 12, 10, 0.95) 0%,
+            rgba(15, 12, 10, 0.75) 45%,
+            rgba(15, 12, 10, 0.15) 100%
+        ),
+        url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920")
+        center center / cover no-repeat;
+}
+
+.hero-content {
+    max-width: 720px;
+    color: white;
+    animation: fadeUp 1.2s ease;
+}
+
+.tagline {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 7vw, 82px);
+    line-height: 1.12;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    color: #ddd;
+    max-width: 550px;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+/* BUTTONS */
+
+.btn-warning {
+    background: var(--gold) !important;
+    border: 1px solid var(--gold) !important;
+    color: var(--dark) !important;
+    padding: 15px 32px;
+    border-radius: 3px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.btn-warning:hover {
+    background: transparent !important;
+    color: var(--gold) !important;
+    transform: translateY(-4px);
+}
+
+/* SECTION HEADINGS */
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 45px);
+    font-weight: 700;
+}
+
+.section-label {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+/* INTRODUCTION */
+
+.intro {
+    padding-top: 110px;
+    padding-bottom: 110px;
+}
+
+.intro p:last-child {
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 2;
+    color: #777;
+}
+
+/* RESTAURANT REVIEWS */
+
+.reviews-section {
+    background: #eee5d9;
+    padding: 110px 0;
+}
+
+.restaurant-card {
+    background: #fff;
+    border: none;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.06);
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+.restaurant-card img {
+    height: 270px;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.restaurant-card:hover img {
+    transform: scale(1.06);
+}
+
+.restaurant-card .card-body {
+    padding: 28px;
+}
+
+.location {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    color: var(--accent);
+}
+
+.restaurant-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+.restaurant-card p {
+    color: #777;
+    line-height: 1.8;
+}
+
+.stars {
+    color: var(--gold) !important;
+    font-size: 21px;
+}
+
+.rating {
+    color: var(--accent) !important;
+    font-weight: 600;
+}
+
+/* ABOUT CLAIRE */
+
+.about-section {
+    background: var(--cream);
+    padding: 110px 0;
+}
+
+.about-image {
+    height: 520px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+    box-shadow: 20px 20px 0 var(--gold);
+}
+
+.about-section p:not(.section-label) {
+    color: #777;
+    line-height: 2;
+}
+
+/* CONTACT SECTION */
+
+.contact-section {
+    background:
+        linear-gradient(rgba(20,15,12,.92), rgba(20,15,12,.92)),
+        url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600")
+        center / cover no-repeat;
+    color: white;
+    padding: 110px 20px;
+}
+
+.contact-section p:not(.section-label) {
+    color: #ccc;
+    margin: 20px 0;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #100e0c;
+    color: var(--muted);
+    padding: 35px 15px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 75vh;
+        padding: 70px 7%;
+        background-position: 60% center;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .navbar-brand {
+        font-size: 24px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 12px 0;
+    }
+
+    .intro,
+    .reviews-section,
+    .about-section {
+        padding: 70px 20px;
+    }
+
+    .restaurant-card img {
+        height: 230px;
+    }
+
+    .about-image {
+        height: 350px;
+        box-shadow: 10px 10px 0 var(--gold);
+    }
+}
